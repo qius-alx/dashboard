@@ -1,0 +1,14 @@
+{
+    "last_analysis_timestamp": "2023-10-27T10:00:00.000000",
+    "patients_by_diagnosis": {
+        "Hypertension": 2,
+        "Diabetes": 2,
+        "Asthma": 2,
+        "Migraine": 2
+    },
+    "average_treatment_cost": 140.25,
+    "gender_distribution": {
+        "Male": 4,
+        "Female": 4
+    }
+}
